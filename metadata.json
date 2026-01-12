@@ -1,0 +1,5 @@
+{
+  "name": "BK Capital Portfolio Tracker",
+  "description": "A minimalist investment portfolio tracker tailored for the Rwandan stock market (RSE). Manually track Bank of Kigali, MTN Rwanda, and other local stocks with real-time profit/loss calculations and AI-driven insights.",
+  "requestFramePermissions": []
+}
